@@ -1,0 +1,37 @@
+'use strict';
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const authorText = (s) => esc(s).replaceAll('Syeda Fiza Rubab', '<strong>Syeda Fiza Rubab</strong>');
+const external = (url, label, cls='text-link') => `<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`;
+$('.patch-grid').innerHTML = '<span></span>'.repeat(32);
+$('.menu-toggle').addEventListener('click', () => { const state = $('.menu-toggle').getAttribute('aria-expanded') !== 'true'; $('.menu-toggle').setAttribute('aria-expanded', String(state)); $('#nav').classList.toggle('open', state); });
+$('#nav').addEventListener('click', e => { if(e.target.closest('a')) { $('.menu-toggle').setAttribute('aria-expanded','false'); $('#nav').classList.remove('open'); }});
+async function init() {
+  const response = await fetch('content.json');
+  if (!response.ok) throw new Error('Unable to load portfolio content');
+  const data = await response.json();
+  $('#intro').textContent = data.intro;
+  $('#affiliation').textContent = data.affiliation;
+  $('#degree-status').textContent = data.status;
+  $('#degree').textContent = data.degree;
+  $('#availability').textContent = data.availability;
+  $('#contact-availability').textContent = data.availability;
+  $('#scholar-link').href = data.scholar;
+  $('#researchgate-link').href = data.researchgate;
+  $('#email-link').href = $('#contact-email').href = 'mailto:' + data.email;
+  $('#contact-email').textContent = data.email;
+  $('#updated-label').textContent = 'Updated ' + data.updated;
+  $('#news-list').innerHTML = data.news.map(n => `<article class="news-item"><time>${esc(n.date)}</time><p>${esc(n.text)}</p></article>`).join('');
+  $('#research-grid').innerHTML = data.research.map(r => `<article class="research-card" id="${esc(r.id)}"><div class="research-image"><img src="${esc(r.image)}" alt="${esc(r.alt)}" loading="lazy" width="600" height="360"></div><div class="card-content"><span class="topic">${esc(r.topic)}</span><h3>${esc(r.name)}</h3><p class="venue-small">${esc(r.venue)}</p><p class="card-description">${esc(r.description)}</p><p class="contribution">${esc(r.contribution)}</p>${external(r.url,'Read the paper')}</div></article>`).join('');
+  const renderPubs = (filter) => {
+    const selected = data.publications.filter(p => filter === 'All' || p.topic === filter);
+    $('#publication-list').innerHTML = selected.map(p => `<article class="publication"><span class="pub-year">${esc(p.year)}</span><div><h3>${esc(p.title)}</h3><p class="authors">${authorText(p.authors)}</p><p class="pub-venue">${esc(p.venue)}</p><p class="pub-note">${p.status === 'Accepted' ? '<span class="badge">Accepted</span>' : ''}<span>${esc(p.note)}</span></p></div><div class="pub-action">${p.url ? external(p.url,'Paper') : '<span>Forthcoming</span>'}</div></article>`).join('');
+    $('#publication-count').textContent = `${selected.length} publications shown. Filter: ${filter}.`;
+  };
+  renderPubs('All');
+  document.querySelectorAll('[data-filter]').forEach(button => button.addEventListener('click', () => {document.querySelectorAll('[data-filter]').forEach(b => b.setAttribute('aria-pressed',String(b === button))); renderPubs(button.dataset.filter);}));
+  $('#project-grid').innerHTML = data.projects.map(p => `<article class="project-card"><h3>${esc(p.name)}</h3><p class="project-label">${esc(p.label)}</p><p>${esc(p.description)}</p><p class="project-context">${esc(p.context)}</p><div class="project-bottom"><div class="tags">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div>${external(p.url,p.linkLabel || 'Project page')}</div></article>`).join('');
+  $('#experience-list').innerHTML = data.experience.map(e => `<article class="experience"><time>${esc(e.period)}</time><h3>${esc(e.title)}</h3><p class="place">${esc(e.place)}</p><p class="detail">${esc(e.detail)}</p></article>`).join('');
+  $('#awards-list').innerHTML = data.awards.map(a => `<article class="award"><time>${esc(a.year)}</time><div><h4>${esc(a.name)}</h4><p>${esc(a.organization)}</p></div></article>`).join('');
+}
+init().catch(() => { $('#intro').textContent = 'Computer vision researcher at Yeungnam University. Dissertation successfully defended; Ph.D. completion expected February 2027.'; $('#news-list').innerHTML = '<p class="load-error">The research lists could not load. Please refresh, or download the CV above.</p>'; });

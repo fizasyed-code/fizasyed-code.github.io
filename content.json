@@ -1,0 +1,205 @@
+{
+  "updated": "4 December 2026",
+  "name": "Syeda Fiza Rubab",
+  "github": "https://github.com/fizasyed-code",
+  "email": "fizasyed@yu.ac.kr",
+  "scholar": "https://scholar.google.com/citations?user=yjZpZX4AAAAJ&hl=en",
+  "researchgate": "https://www.researchgate.net/profile/Syeda-Fiza-Rubab",
+  "intro": "I study efficient, robust, and explainable computer vision. My work connects selective visual-token processing, diffusion-based augmentation, and analysis of the evidence behind model predictions.",
+  "affiliation": "Yeungnam University, South Korea",
+  "status": "Ph.D. candidate · Dissertation successfully defended",
+  "degree": "Ph.D. completion expected February 2027",
+  "availability": "Available for postdoctoral and research opportunities from March 2027",
+  "news": [
+    {
+      "date": "Dec 2026",
+      "text": "Our paper on augmentation leakage in single-domain generalized object detection was accepted to the AAAI 2027 Main Technical Track. I am a co-first author."
+    },
+    {
+      "date": "2026",
+      "text": "Received a Paper Presentation Award at the IeMeK Conference."
+    },
+    {
+      "date": "2026",
+      "text": "Dyna-ViT appeared in CVPR Findings, and SafeDrive in the CVPR Workshop on Autonomous Driving."
+    }
+  ],
+  "research": [
+    {
+      "id": "dynavit",
+      "name": "Dyna-ViT",
+      "topic": "Efficiency",
+      "image": "assets/dynavit.png",
+      "alt": "Architecture figure from the Dyna-ViT paper showing visual token selection before the encoder.",
+      "venue": "CVPR Findings 2026",
+      "description": "Parameter-free token selection before the Vision Transformer encoder, preserving the backbone architecture while reducing the visual sequence.",
+      "contribution": "First-author research on pre-encoder pruning and controlled accuracy–efficiency evaluation.",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Rubab_Dyna-ViT_Parameter-Free_Pre-Encoder_Token_Pruning_for_Efficient_Vision_Transformers_CVPRF_2026_paper.html"
+    },
+    {
+      "id": "safedrive",
+      "name": "SafeDrive",
+      "topic": "Robustness",
+      "image": "assets/safedrive.png",
+      "alt": "Figure from SafeDrive illustrating geometry-aware diffusion augmentation for adverse-weather perception.",
+      "venue": "CVPR Workshop on Autonomous Driving 2026",
+      "description": "Depth- and edge-conditioned diffusion augmentation for studying semantic segmentation under adverse weather and nighttime conditions.",
+      "contribution": "First-author research on synthetic weather variations, scene-structure preservation, and robustness evaluation.",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/WAD/html/Rubab_SafeDrive_Improving_Adverse-Weather_Robustness_in_Autonomous_Driving_via_Geometry-Aware_Diffusion_CVPRW_2026_paper.html"
+    },
+    {
+      "id": "firedetxplainer",
+      "name": "FireDetXplainer",
+      "topic": "Explainability",
+      "image": "assets/firedetxplainer.png",
+      "alt": "Figure from FireDetXplainer showing visual explanations for wildfire detection.",
+      "venue": "IEEE Access 2024",
+      "description": "Wildfire image classification with explainable-AI analysis to examine the visual evidence supporting model predictions.",
+      "contribution": "First-author research combining visual classification with explanation analysis.",
+      "url": "https://doi.org/10.1109/ACCESS.2024.3383653"
+    }
+  ],
+  "publications": [
+    {
+      "year": "2027",
+      "topic": "Robustness",
+      "title": "Strong Baselines Expose Augmentation Leakage in Single-Domain Generalized Object Detection",
+      "authors": "Arslan Abdul Ghaffar, Syeda Fiza Rubab, Ingyu Lee, and Gyu Sang Choi",
+      "venue": "AAAI Conference on Artificial Intelligence · Main Technical Track",
+      "status": "Accepted",
+      "note": "Co-first author · Not yet published",
+      "url": null
+    },
+    {
+      "year": "2026",
+      "topic": "Efficiency",
+      "title": "Dyna-ViT: Parameter-Free Pre-Encoder Token Pruning for Efficient Vision Transformers",
+      "authors": "Syeda Fiza Rubab, Arslan Abdul Ghaffar, Malik Junaid Jami Gul, Sheriff Murtala, Ingyu Lee, and Gyu Sang Choi",
+      "venue": "CVPR Findings",
+      "status": "Published",
+      "note": "First author",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Rubab_Dyna-ViT_Parameter-Free_Pre-Encoder_Token_Pruning_for_Efficient_Vision_Transformers_CVPRF_2026_paper.html"
+    },
+    {
+      "year": "2026",
+      "topic": "Robustness",
+      "title": "SafeDrive: Improving Adverse-Weather Robustness in Autonomous Driving via Geometry-Aware Diffusion Augmentation",
+      "authors": "Syeda Fiza Rubab, Arslan Abdul Ghaffar, Ingyu Lee, and Gyu Sang Choi",
+      "venue": "CVPR Workshop on Autonomous Driving",
+      "status": "Published",
+      "note": "First author",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/WAD/html/Rubab_SafeDrive_Improving_Adverse-Weather_Robustness_in_Autonomous_Driving_via_Geometry-Aware_Diffusion_CVPRW_2026_paper.html"
+    },
+    {
+      "year": "2024",
+      "topic": "Explainability",
+      "title": "FireDetXplainer: Decoding Wildfire Detection With Transparency and Explainable AI Insights",
+      "authors": "Syeda Fiza Rubab, Arslan Abdul Ghaffar, and Gyu Sang Choi",
+      "venue": "IEEE Access · Volume 12 · Pages 52378–52389",
+      "status": "Published",
+      "note": "First author",
+      "url": "https://doi.org/10.1109/ACCESS.2024.3383653"
+    }
+  ],
+  "projects": [
+    {
+      "name": "MISE",
+      "label": "Multimodal instruction to skill execution",
+      "description": "A collaborative simulated bimanual manipulation system combining learned vision-language progress gating, dependency-aware execution, and adaptive recovery.",
+      "context": "Contributor · Repository hosted by Arslan Abdul Ghaffar",
+      "url": "https://github.com/arslanabdulghaffar/mise-soul-stacks",
+      "tags": ["Embodied AI", "OpenVINO"],
+      "linkLabel": "GitHub repository"
+    },
+    {
+      "name": "ReKit",
+      "label": "Visual recovery intelligence",
+      "description": "A team prototype connecting visual inspection, human review, and compatibility-constrained planning for component recovery.",
+      "context": "NeuralFoundry · AMD Developer Hackathon: ACT III · 2026",
+      "url": "https://github.com/arslanabdulghaffar/ReKit",
+      "tags": [
+        "Computer vision",
+        "Decision support"
+      ],
+      "linkLabel": "GitHub repository"
+    },
+    {
+      "name": "ParityLens",
+      "label": "Preprocessing parity debugger",
+      "description": "A team tool for locating computer-vision preprocessing differences and checking repairs against unchanged tests.",
+      "context": "NeuralFoundry · IBM Bob 2.0 Hackathon · 2026",
+      "url": "https://github.com/arslanabdulghaffar/paritylens",
+      "tags": [
+        "Evaluation",
+        "Developer tools"
+      ],
+      "linkLabel": "GitHub repository"
+    },
+    {
+      "name": "TableGuard-Lite",
+      "label": "Safe bimanual VLA control",
+      "description": "A team prototype combining runtime checks, recovery-oriented learning, OpenVINO export, and Intel CPU inference.",
+      "context": "Logic Lords · AI Infra Summit Hackathon · 2026",
+      "url": "https://github.com/fizasyed-code/tableguard_lite",
+      "tags": [
+        "Embodied AI",
+        "Inference"
+      ],
+      "linkLabel": "GitHub repository"
+    },
+    {
+      "name": "VoxOps",
+      "label": "Voice, evidence, and safe recovery",
+      "description": "A team prototype for voice-driven incident investigation with evidence checks and human-approved recovery in simulated infrastructure.",
+      "context": "NeuralFoundry · AssemblyAI Voice Agent Hackathon · 2026",
+      "url": "https://github.com/arslanabdulghaffar/voxops",
+      "tags": [
+        "Voice agents",
+        "Human oversight"
+      ],
+      "linkLabel": "GitHub repository"
+    }
+  ],
+  "experience": [
+    {
+      "period": "2023–present",
+      "title": "Ph.D. Researcher / Research Assistant",
+      "place": "Yeungnam University, South Korea",
+      "detail": "Artificial Intelligence Lab, Department of Information and Communication Engineering. Advisor: Prof. Gyu Sang Choi."
+    },
+    {
+      "period": "Jan–Sep 2023",
+      "title": "AI Expert",
+      "place": "NBTHub · Remote",
+      "detail": "Research and development experience in artificial intelligence."
+    },
+    {
+      "period": "2020–2022",
+      "title": "Visiting Lecturer",
+      "place": "The Islamia University of Bahawalpur, Pakistan",
+      "detail": "Teaching in machine learning and AI laboratory courses."
+    }
+  ],
+  "awards": [
+    {
+      "year": "2026",
+      "name": "Paper Presentation Award",
+      "organization": "IeMeK Conference"
+    },
+    {
+      "year": "2025",
+      "name": "Presentation Award",
+      "organization": "IeMeK Conference"
+    },
+    {
+      "year": "2024",
+      "name": "Outstanding Research Award",
+      "organization": "IeMeK"
+    },
+    {
+      "year": "2024",
+      "name": "Best Paper Awards (two)",
+      "organization": "IeMeK Conference"
+    }
+  ]
+}
