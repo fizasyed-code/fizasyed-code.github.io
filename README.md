@@ -3,21 +3,29 @@
 A one-page academic portfolio for efficient, robust, and explainable computer vision.
 Plain HTML, CSS, JavaScript, and JSON; no package installation or build step is required.
 
-## Publish with GitHub Pages
+## Live website
 
-1. Use the account `fizasyed-code` and repository `fizasyed-code.github.io`.
-2. If that repository already exists, inspect and preserve its existing contents before applying these files.
-3. Put `index.html`, `styles.css`, `app.js`, `content.json`, `.nojekyll`, and `assets/` at the repository root.
-4. Under **Settings → Pages**, select **Deploy from a branch**, branch **main**, folder **/(root)**, then Save.
-5. Wait for the Pages deployment to succeed. The intended URL is `https://fizasyed-code.github.io/`.
-6. Check the live page before adding that URL to applications or the GitHub profile.
+**[View the research portfolio](https://fizasyed-code.github.io/)**
 
-This local package is prepared for publication; it does not mean the repository or Pages deployment already exists.
+The GitHub Pages website was published and verified on **4 December 2026**.
+Its source repository is [fizasyed-code/fizasyed-code.github.io](https://github.com/fizasyed-code/fizasyed-code.github.io).
+GitHub Pages publishes from the `main` branch and repository root (`/`).
+
+Maintain this existing repository; it already contains the website files and its publishing configuration.
+The public [Sites mirror](https://syeda-fiza-rubab-research.castchoi.chatgpt.site/) is retained separately.
+Updates to GitHub Pages do not automatically update that mirror.
 
 ## Update content
 
+### Edit directly on GitHub
+
+1. Open [content.json](https://github.com/fizasyed-code/fizasyed-code.github.io/blob/main/content.json) while signed in to `fizasyed-code`.
+2. Select the pencil icon to edit the file.
+3. Update the relevant record and the top-level `updated` date. Preserve JSON commas, quotation marks, brackets, and field names.
+4. Select **Commit changes**, describe the update, and commit it to `main`.
+5. Wait for the Pages build to succeed, then reload the live portfolio and check the changed section.
+
 Edit `content.json` to add news, publications, research cards, projects, experience, or awards.
-Keep the JSON valid, including commas and quotation marks. Update the `updated` date.
 
 - Add a paper: add an item to `publications` with the exact author order and venue/track. Use `Accepted` while accepted but unpublished; add a paper URL only when public.
 - Add an award: add an item to `awards` and, if useful, `news`.
@@ -27,6 +35,7 @@ Keep the JSON valid, including commas and quotation marks. Update the `updated` 
 
 Commit and push changes to the publishing branch. GitHub Pages then redeploys them.
 The repository stores the history of changes; it does not automatically discover new research achievements.
+If you also use the local source package, pull or copy your latest GitHub edits into that source before regenerating or uploading it, so older local content does not overwrite newer changes.
 
 ## Local preview
 
