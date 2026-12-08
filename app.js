@@ -3,6 +3,34 @@ const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const authorText = (s) => esc(s).replaceAll('Syeda Fiza Rubab', '<strong>Syeda Fiza Rubab</strong>');
 const external = (url, label, cls='text-link') => `<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`;
+const themeButton = $('#theme-toggle');
+const themeMedia = matchMedia('(prefers-color-scheme: dark)');
+const storedTheme = () => {
+  try { const saved = localStorage.getItem('sfr-theme'); if (saved === 'light' || saved === 'dark') return saved; } catch (_) {}
+  try { return document.cookie.match(/(?:^|;\s*)sfr-theme=(light|dark)(?:;|$)/)?.[1] || null; } catch (_) { return null; }
+};
+function updateThemeButton() {
+  const dark = document.documentElement.dataset.theme === 'dark';
+  const action = dark ? 'Switch to light mode' : 'Switch to dark mode';
+  themeButton.setAttribute('aria-label', action);
+  themeButton.title = action;
+  $('#theme-icon').textContent = dark ? '☀' : '☾';
+  $('#theme-label').textContent = dark ? 'Light' : 'Dark';
+  document.querySelector('meta[name="theme-color"]').content = dark ? '#161c25' : '#1d2d3d';
+}
+themeButton.addEventListener('click', () => {
+  const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  document.documentElement.dataset.theme = next;
+  try { localStorage.setItem('sfr-theme', next); } catch (_) {}
+  try { document.cookie = `sfr-theme=${next}; Max-Age=31536000; Path=/; SameSite=Lax`; } catch (_) {}
+  updateThemeButton();
+});
+themeMedia.addEventListener('change', e => {
+  if (storedTheme() === 'light' || storedTheme() === 'dark') return;
+  document.documentElement.dataset.theme = e.matches ? 'dark' : 'light';
+  updateThemeButton();
+});
+updateThemeButton();
 $('.patch-grid').innerHTML = '<span></span>'.repeat(32);
 $('.menu-toggle').addEventListener('click', () => { const state = $('.menu-toggle').getAttribute('aria-expanded') !== 'true'; $('.menu-toggle').setAttribute('aria-expanded', String(state)); $('#nav').classList.toggle('open', state); });
 $('#nav').addEventListener('click', e => { if(e.target.closest('a')) { $('.menu-toggle').setAttribute('aria-expanded','false'); $('#nav').classList.remove('open'); }});

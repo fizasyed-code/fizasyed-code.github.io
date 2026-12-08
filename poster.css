@@ -5,34 +5,34 @@
   gap: 2.2rem;
   margin: 0 0 2.5rem;
   padding: 1.5rem;
-  border: 1px solid #d5dfd3;
+  border: 1px solid #e4d9dd;
   border-radius: 10px;
-  background: #f8f9f4;
+  background: #faf6f7;
 }
 
 .poster-preview {
   display: block;
   max-width: 255px;
   padding: .5rem;
-  border: 1px solid #d5dfd3;
+  border: 1px solid #e4d9dd;
   background: #fff;
-  box-shadow: 0 6px 18px rgba(33, 61, 44, .08);
+  box-shadow: 0 6px 18px rgba(49, 31, 42, .09);
 }
 
 .poster-preview img { width: 100%; height: auto; }
-.poster-feature-copy .eyebrow { color: #456c58; margin-bottom: .65rem; }
+.poster-feature-copy .eyebrow { color: #7a4053; margin-bottom: .65rem; }
 .poster-feature-copy h3 {
   max-width: 650px;
   margin-bottom: 1rem;
-  color: #25382f;
+  color: #1d2d3d;
   font-family: Georgia, 'Times New Roman', serif;
   font-size: clamp(1.3rem, 2.3vw, 1.8rem);
   line-height: 1.3;
 }
 .poster-feature-copy > p:not(.eyebrow) { max-width: 650px; margin-bottom: 1rem; }
-.poster-feature-copy .poster-status { color: #456c58; font-size: .9rem; font-weight: 600; }
-.poster-feature-copy .button { display: inline-block; background: #28493b; border-color: #28493b; }
-.poster-feature-copy .button:hover { background: #1b3329; border-color: #1b3329; }
+.poster-feature-copy .poster-status { color: #7a4053; font-size: .9rem; font-weight: 600; }
+.poster-feature-copy .button { display: inline-block; background: #70404f; border-color: #70404f; }
+.poster-feature-copy .button:hover { background: #572f3d; border-color: #572f3d; }
 .pub-action { display: flex; flex-direction: column; align-items: flex-end; gap: .3rem; text-align: right; }
 
 @media (max-width: 740px) {

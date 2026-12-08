@@ -4,19 +4,35 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Syeda Fiza Rubab researches efficient, robust and explainable computer vision. Explore publications, research projects and her academic CV.">
-  <meta name="theme-color" content="#173d4c">
+  <meta name="theme-color" content="#1d2d3d">
+  <meta name="color-scheme" content="light dark">
   <title>Syeda Fiza Rubab · Computer Vision Research</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    (() => {
+      let saved;
+      try { saved = localStorage.getItem('sfr-theme'); } catch (_) {}
+      if (saved !== 'light' && saved !== 'dark') {
+        try { saved = document.cookie.match(/(?:^|;\s*)sfr-theme=(light|dark)(?:;|$)/)?.[1]; } catch (_) {}
+      }
+      const dark = saved === 'dark' || (saved !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      document.querySelector('meta[name="theme-color"]').content = dark ? '#161c25' : '#1d2d3d';
+    })();
+  </script>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="poster.css">
+  <link rel="stylesheet" href="theme.css">
   <script src="app.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header"><div class="nav-wrap">
     <a class="wordmark" href="#home" aria-label="Syeda Fiza Rubab home"><span class="monogram">SFR</span><span>Syeda Fiza Rubab</span></a>
-    <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Main navigation"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#about">About</a><a class="nav-contact" href="#contact">Contact</a></nav>
+    <div class="nav-actions"><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode"><span id="theme-icon" aria-hidden="true">☾</span><span id="theme-label">Dark</span></button><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button></div>
   </div></header>
   <main id="main">
     <section class="hero wrap" id="home">
