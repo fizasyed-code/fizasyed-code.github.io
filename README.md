@@ -28,6 +28,7 @@ Updates to GitHub Pages do not automatically update that mirror.
 Edit `content.json` to add news, publications, research cards, projects, experience, or awards.
 
 - Add a paper: add an item to `publications` with the exact author order and venue/track. Use `Accepted` while accepted but unpublished; add a paper URL only when public.
+- Add or replace a poster: place its PDF and preview image in `assets/`, then set `poster` and `posterImage` on that publication. The featured poster card and publication link update from those fields.
 - Add an award: add an item to `awards` and, if useful, `news`.
 - Add a project: add an item to `projects` with a real public URL and a concise description of your contribution or team context.
 - Replace the CV: overwrite `assets/Syeda_Fiza_Rubab_CV.pdf` with the latest version.

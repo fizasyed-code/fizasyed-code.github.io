@@ -1,5 +1,5 @@
 {
-  "updated": "4 December 2026",
+  "updated": "8 December 2026",
   "name": "Syeda Fiza Rubab",
   "github": "https://github.com/fizasyed-code",
   "email": "fizasyed@yu.ac.kr",
@@ -68,7 +68,9 @@
       "venue": "AAAI Conference on Artificial Intelligence · Main Technical Track",
       "status": "Accepted",
       "note": "Co-first author · Not yet published",
-      "url": null
+      "url": null,
+      "poster": "assets/AAAI2027_SDG_Poster.pdf",
+      "posterImage": "assets/AAAI2027_SDG_Poster_Thumbnail.png"
     },
     {
       "year": "2026",
