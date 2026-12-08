@@ -16,7 +16,7 @@ function updateThemeButton() {
   themeButton.title = action;
   $('#theme-icon').textContent = dark ? '☀' : '☾';
   $('#theme-label').textContent = dark ? 'Light' : 'Dark';
-  document.querySelector('meta[name="theme-color"]').content = dark ? '#161c25' : '#1d2d3d';
+  document.querySelector('meta[name="theme-color"]').content = dark ? '#202734' : '#1d2d3d';
 }
 themeButton.addEventListener('click', () => {
   const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
