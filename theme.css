@@ -74,3 +74,9 @@ html[data-theme="dark"] .poster-feature-copy .button:hover { background: #e7bdc9
 @media (max-width: 740px) {
   html[data-theme="dark"] nav { background: #2b3544; }
 }
+.profile-photo { width: 170px; height: 170px; max-width: 100%; margin: 0 auto; object-fit: cover; object-position: center 35%; border-radius: 50%; border: 3px solid var(--paper); box-shadow: 0 0 0 1px var(--line); }
+.research-mark.has-photo .patch-grid { display: none; }
+.photo-editor { margin: 0 0 1.3rem; padding: .8rem .9rem; border: 1px solid var(--line); border-radius: 3px; background: var(--paper); }
+.photo-editor a { font-weight: 700; }
+.photo-editor p { margin-top: .35rem; font-size: .84rem; }
+@media (max-width: 740px) { .research-mark.has-photo { display: block; } }

@@ -32,6 +32,11 @@ themeMedia.addEventListener('change', e => {
 });
 updateThemeButton();
 $('.patch-grid').innerHTML = '<span></span>'.repeat(32);
+if (new URLSearchParams(location.search).get('edit') === '1') $('#photo-editor').hidden = false;
+const profilePhoto = $('#profile-photo');
+profilePhoto.addEventListener('load', () => { profilePhoto.hidden = false; $('#research-mark').classList.add('has-photo'); });
+profilePhoto.addEventListener('error', () => { profilePhoto.hidden = true; $('#research-mark').classList.remove('has-photo'); });
+profilePhoto.src = 'https://fizasyed-code.github.io/assets/profile-photo.jpg';
 $('.menu-toggle').addEventListener('click', () => { const state = $('.menu-toggle').getAttribute('aria-expanded') !== 'true'; $('.menu-toggle').setAttribute('aria-expanded', String(state)); $('#nav').classList.toggle('open', state); });
 $('#nav').addEventListener('click', e => { if(e.target.closest('a')) { $('.menu-toggle').setAttribute('aria-expanded','false'); $('#nav').classList.remove('open'); }});
 async function init() {

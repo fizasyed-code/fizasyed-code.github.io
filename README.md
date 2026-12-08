@@ -17,6 +17,10 @@ Updates to GitHub Pages do not automatically update that mirror.
 
 ## Update content
 
+### Add or replace your portrait
+
+Open the [owner photo shortcut](https://fizasyed-code.github.io/?edit=1) and select **Upload portrait on GitHub**. Sign in to your `fizasyed-code` account, upload a square JPG named exactly `profile-photo.jpg` into `assets/`, and commit it to `main`. Both public portfolio copies will show the image after GitHub Pages publishes, because they use the same portrait URL. Until then, the research graphic remains visible. A photo at least 400 × 400 pixels is recommended. The shortcut uses GitHub authentication; the public portfolio itself does not accept anonymous uploads.
+
 ### Edit directly on GitHub
 
 1. Open [content.json](https://github.com/fizasyed-code/fizasyed-code.github.io/blob/main/content.json) while signed in to `fizasyed-code`.
