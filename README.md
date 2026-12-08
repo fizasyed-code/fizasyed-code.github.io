@@ -32,6 +32,7 @@ Open the [owner photo shortcut](https://fizasyed-code.github.io/?edit=1) and sel
 Edit `content.json` to add news, publications, research cards, projects, experience, or awards.
 
 - Add a paper: add an item to `publications` with the exact author order and venue/track. Use `Accepted` while accepted but unpublished; add a paper URL only when public.
+- Add an achievement: insert a new item at the start of `news`. The first item also appears in the hero card. Give it `date`, `title`, and `text`; optionally add `url` and `linkLabel` for a paper, poster, or project link. Update the top-level `updated` date.
 - Add or replace a poster: place its PDF and preview image in `assets/`, then set `poster` and `posterImage` on that publication. The featured poster card and publication link update from those fields.
 - Add an award: add an item to `awards` and, if useful, `news`.
 - Add a project: add an item to `projects` with a real public URL and a concise description of your contribution or team context.

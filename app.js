@@ -54,6 +54,11 @@ async function init() {
   $('#email-link').href = $('#contact-email').href = 'mailto:' + data.email;
   $('#contact-email').textContent = data.email;
   $('#updated-label').textContent = 'Updated ' + data.updated;
+  if (data.news?.length) {
+    const latest = data.news[0];
+    $('#latest-achievement').innerHTML = `<div class="latest-achievement-top"><span>LATEST ACHIEVEMENT</span><span>${esc(latest.date)}</span></div><h2>${esc(latest.title || 'Recent research news')}</h2><p>${esc(latest.text)}</p>${latest.url ? external(latest.url, latest.linkLabel || 'View details') : ''}`;
+    $('#latest-achievement').hidden = false;
+  }
   $('#news-list').innerHTML = data.news.map(n => `<article class="news-item"><time>${esc(n.date)}</time><p>${esc(n.text)}</p></article>`).join('');
   $('#research-grid').innerHTML = data.research.map(r => `<article class="research-card" id="${esc(r.id)}"><div class="research-image"><img src="${esc(r.image)}" alt="${esc(r.alt)}" loading="lazy" width="600" height="360"></div><div class="card-content"><span class="topic">${esc(r.topic)}</span><h3>${esc(r.name)}</h3><p class="venue-small">${esc(r.venue)}</p><p class="card-description">${esc(r.description)}</p><p class="contribution">${esc(r.contribution)}</p>${external(r.url,'Read the paper')}</div></article>`).join('');
   const posterPaper = data.publications.find(p => p.poster && p.posterImage);

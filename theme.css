@@ -3,6 +3,11 @@
 @font-face { font-family: 'Source Serif 4'; src: url('assets/fonts/source-serif-4-latin.woff2') format('woff2'); font-style: normal; font-weight: 400 700; font-display: swap; }
 :root { color-scheme: light; --serif: 'Source Serif 4', Georgia, 'Times New Roman', serif; --sans: 'Source Sans 3', 'Segoe UI', Arial, sans-serif; --muted: #43505d; }
 html[data-theme="light"] .profile-note { background: #f1e7eb; border-color: #dfcfd5; }
+.latest-achievement { margin-top: 2rem; padding: 1.05rem 1.2rem; max-width: 540px; border-left: 3px solid var(--accent); background: var(--soft); }
+.latest-achievement-top { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1rem; color: var(--accent); font-size: .76rem; font-weight: 700; letter-spacing: .08em; }
+.latest-achievement h2 { margin: .55rem 0 .35rem; color: var(--ink); font: 700 1.08rem/1.4 var(--sans); letter-spacing: 0; }
+.latest-achievement p { font-size: .88rem; line-height: 1.55; }
+.latest-achievement a { display: inline-block; margin-top: .5rem; }
 h1, h2, .poster-feature-copy h3 { font-optical-sizing: auto; }
 .poster-feature-copy h3 { font-family: var(--serif); }
 .nav-actions { display: flex; align-items: center; gap: .55rem; flex-shrink: 0; }
