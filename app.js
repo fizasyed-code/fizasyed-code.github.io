@@ -40,7 +40,7 @@ profilePhoto.src = 'https://fizasyed-code.github.io/assets/profile-photo.jpg';
 $('.menu-toggle').addEventListener('click', () => { const state = $('.menu-toggle').getAttribute('aria-expanded') !== 'true'; $('.menu-toggle').setAttribute('aria-expanded', String(state)); $('#nav').classList.toggle('open', state); });
 $('#nav').addEventListener('click', e => { if(e.target.closest('a')) { $('.menu-toggle').setAttribute('aria-expanded','false'); $('#nav').classList.remove('open'); }});
 async function init() {
-  const response = await fetch('content.json');
+  const response = await fetch(`content.json?refresh=${Date.now()}`, { cache: 'no-store' });
   if (!response.ok) throw new Error('Unable to load portfolio content');
   const data = await response.json();
   $('#intro').textContent = data.intro;
