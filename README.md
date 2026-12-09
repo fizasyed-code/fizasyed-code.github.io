@@ -39,6 +39,10 @@ Edit `content.json` to add news, publications, research cards, projects, experie
 - Replace the CV: overwrite `assets/Syeda_Fiza_Rubab_CV.pdf` with the latest version.
 - Change contact details: edit the corresponding fields in `content.json`. The GitHub link is in `index.html`.
 
+### Keep translations current
+
+The header switcher offers English, Korean, and Simplified Chinese. It remembers the visitor's choice in the browser. English text in `content.json` is the source; matching entries in `i18n/ko.json` and `i18n/zh.json` provide translations. When adding or changing a description, news item, award, or project, add the exact new English text as a key in both translation files. Missing translations display in English. Keep official paper titles, author names, and publication venues in their original form. The linked CV, research statement, and poster PDFs remain in English. If you update the GitHub Pages source, update the Sites mirror separately.
+
 Commit and push changes to the publishing branch. GitHub Pages then redeploys them.
 The repository stores the history of changes; it does not automatically discover new research achievements.
 If you also use the local source package, pull or copy your latest GitHub edits into that source before regenerating or uploading it, so older local content does not overwrite newer changes.
@@ -54,6 +58,7 @@ The page fetches `content.json`, so use an HTTP server instead of opening the HT
 - `styles.css`: responsive academic design
 - `app.js`: content rendering, publication filters, and mobile navigation
 - `content.json`: editable research information
+- `i18n/ko.json` and `i18n/zh.json`: Korean and Simplified Chinese translations
 - `assets/`: CV, figures, and favicon
 
 The paper figures are attributed through their adjacent publication links. Their rights remain with their respective rights holders. No blanket software or figure license is asserted by this package.
