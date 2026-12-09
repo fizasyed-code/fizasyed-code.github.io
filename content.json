@@ -36,7 +36,7 @@
       "alt": "Architecture figure from the Dyna-ViT paper showing visual token selection before the encoder.",
       "venue": "CVPR Findings 2026",
       "description": "Parameter-free token selection before the Vision Transformer encoder, preserving the backbone architecture while reducing the visual sequence.",
-      "contribution": "First-author research on pre-encoder pruning and controlled accuracy–efficiency evaluation.",
+      "contribution": "As first author, studied token selection before the encoder and evaluated the accuracy–efficiency trade-off.",
       "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Rubab_Dyna-ViT_Parameter-Free_Pre-Encoder_Token_Pruning_for_Efficient_Vision_Transformers_CVPRF_2026_paper.html"
     },
     {
@@ -47,7 +47,7 @@
       "alt": "Figure from SafeDrive illustrating geometry-aware diffusion augmentation for adverse-weather perception.",
       "venue": "CVPR Workshop on Autonomous Driving 2026",
       "description": "Depth- and edge-conditioned diffusion augmentation for studying semantic segmentation under adverse weather and nighttime conditions.",
-      "contribution": "First-author research on synthetic weather variations, scene-structure preservation, and robustness evaluation.",
+      "contribution": "As first author, studied geometry-conditioned weather augmentation and evaluated segmentation robustness.",
       "url": "https://openaccess.thecvf.com/content/CVPR2026W/WAD/html/Rubab_SafeDrive_Improving_Adverse-Weather_Robustness_in_Autonomous_Driving_via_Geometry-Aware_Diffusion_CVPRW_2026_paper.html"
     },
     {
@@ -58,7 +58,7 @@
       "alt": "Figure from FireDetXplainer showing visual explanations for wildfire detection.",
       "venue": "IEEE Access 2024",
       "description": "Wildfire image classification with explainable-AI analysis to examine the visual evidence supporting model predictions.",
-      "contribution": "First-author research combining visual classification with explanation analysis.",
+      "contribution": "As first author, combined wildfire classification with visual explanation analysis.",
       "url": "https://doi.org/10.1109/ACCESS.2024.3383653"
     }
   ],
@@ -70,7 +70,7 @@
       "authors": "Arslan Abdul Ghaffar, Syeda Fiza Rubab, Ingyu Lee, and Gyu Sang Choi",
       "venue": "AAAI Conference on Artificial Intelligence · Main Technical Track",
       "status": "Accepted",
-      "note": "Co-first author · Not yet published",
+      "note": "Co-first author",
       "url": null,
       "poster": "assets/AAAI2027_SDG_Poster.pdf",
       "posterImage": "assets/AAAI2027_SDG_Poster_Thumbnail.png"
@@ -111,7 +111,8 @@
       "name": "MISE",
       "label": "Multimodal instruction to skill execution",
       "description": "A collaborative simulated bimanual manipulation system combining learned vision-language progress gating, dependency-aware execution, and adaptive recovery.",
-      "context": "Contributor · Repository hosted by Arslan Abdul Ghaffar",
+      "role": "Contributor",
+      "context": "Repository hosted by Arslan Abdul Ghaffar",
       "url": "https://github.com/arslanabdulghaffar/mise-soul-stacks",
       "tags": ["Embodied AI", "OpenVINO"],
       "linkLabel": "GitHub repository"
@@ -120,6 +121,7 @@
       "name": "ReKit",
       "label": "Visual recovery intelligence",
       "description": "A team prototype connecting visual inspection, human review, and compatibility-constrained planning for component recovery.",
+      "role": "NeuralFoundry team member",
       "context": "NeuralFoundry · AMD Developer Hackathon: ACT III · 2026",
       "url": "https://github.com/arslanabdulghaffar/ReKit",
       "tags": [
@@ -132,6 +134,7 @@
       "name": "ParityLens",
       "label": "Preprocessing parity debugger",
       "description": "A team tool for locating computer-vision preprocessing differences and checking repairs against unchanged tests.",
+      "role": "NeuralFoundry team member",
       "context": "NeuralFoundry · IBM Bob 2.0 Hackathon · 2026",
       "url": "https://github.com/arslanabdulghaffar/paritylens",
       "tags": [
@@ -144,6 +147,7 @@
       "name": "TableGuard-Lite",
       "label": "Safe bimanual VLA control",
       "description": "A team prototype combining runtime checks, recovery-oriented learning, OpenVINO export, and Intel CPU inference.",
+      "role": "Logic Lords team member",
       "context": "Logic Lords · AI Infra Summit Hackathon · 2026",
       "url": "https://github.com/fizasyed-code/tableguard_lite",
       "tags": [
@@ -156,6 +160,7 @@
       "name": "VoxOps",
       "label": "Voice, evidence, and safe recovery",
       "description": "A team prototype for voice-driven incident investigation with evidence checks and human-approved recovery in simulated infrastructure.",
+      "role": "NeuralFoundry team member",
       "context": "NeuralFoundry · AssemblyAI Voice Agent Hackathon · 2026",
       "url": "https://github.com/arslanabdulghaffar/voxops",
       "tags": [
