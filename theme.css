@@ -81,6 +81,8 @@ html[data-theme="dark"] .badge { background: #3b2d39; border-color: #765b6a; col
 html[data-theme="dark"] .tags span { background: #353542; color: #d8d6dc; }
 html[data-theme="dark"] .experience { border-color: var(--line); }
 html[data-theme="dark"] .recognition { background: #27303e; }
+.ip-list { margin: .55rem 0 .85rem; padding-left: 1.15rem; color: var(--ink); font-size: .86rem; line-height: 1.5; }
+.ip-list li + li { margin-top: .5rem; }
 html[data-theme="dark"] .contact-section { background: #2a2c3b; border-color: var(--line); }
 html[data-theme="dark"] .skip:focus { background: #2b3544; }
 html[data-theme="dark"] .load-error { color: #f5aaa1; border-color: #85504e; }
